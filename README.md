@@ -17,6 +17,15 @@ npm run dev
 
 Open: `http://localhost:5173`
 
+## Tech Stack
+
+- React 18 (UI)
+- TypeScript 5 (type-safe codebase)
+- Vite 5 (dev server + production build)
+- Plain CSS (custom styling, no UI framework)
+- Native `fetch` for GraphQL and keep-alive API requests
+- Vite middleware proxy for local CORS-safe API forwarding
+
 ## Endpoint
 
 Default endpoint is preconfigured to:
@@ -53,8 +62,8 @@ with header:
 
 The device listing uses your provided `devicesPaginated` query shape with this paging model:
 - `pageSize: 200`
-- `sortField: hostname`
-- `sortOrder: asc`
+- `sortField: lastAuditDate`
+- `sortOrder: desc`
 
 ## Device Patch Action
 
